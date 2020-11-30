@@ -1,1 +1,13 @@
-Welcome to the Programmes wiki!
+# Voici le wiki de la plupart des "gros programmes" que l'on a du créer lors de notre année de terminale en NSI.
+
+## Liste des programmes crées:
+
+* Calculatrice HP en Python (CLI)
+* Utilisation du SQL dans Python (CLI)
+
+L'utilisation des programmes est l'acronyme entre paranthèse:
+
+* CLI -> Command LIne  
+* WEB -> Page web
+* TUI -> Terminal User Interface
+* GUI -> Graphical User interface 
