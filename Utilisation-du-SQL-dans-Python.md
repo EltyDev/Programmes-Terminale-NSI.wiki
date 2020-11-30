@@ -22,6 +22,9 @@ La fonction d'affichage est concue en plusieur étapes:
 
 ## 📚 Le menu
 
+Nous avons ajouté la fonction menu pour afficher les fonctions utilisable dans le programme, et comment les utiliser, il est coloré et facilement compréhensible, selon moi. Il suffit d'appuyer sur la touche `m`.
+
+
 
 ## 🤓 Qui a fait quoi ?
 
