@@ -10,9 +10,9 @@ On rentre en premier les valeurs puis les opérations.
 
 ## ➗ Opération
 
-* `` : Addition
-* `` : Soustraction
-* `` : Multiplication
+* `+` : Addition
+* `-` : Soustraction
+* `*` : Multiplication
 * `/` : Division
 * `**` : Puissance
 * `sin` : Sinus
