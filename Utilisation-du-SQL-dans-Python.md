@@ -18,7 +18,7 @@ La fonction d'affichage est concue en plusieur étapes:
 2. Puis, pour chaque lignes, on utilise la somme total des longueur maximal de chaque attribut plus le nombre d'espaces qui correspond à 2 fois le nombre d'attribut plus le nombre de barre qui correspont au nombre total des attributs plus 1 pour afficher `-` pour chaque itération.
 3. Aussi, pour chaque lignes on commence l'itération de la ligne en passant une ligne puis en mettant une barre `|` et un espace.
 4. Et dans chaque case du tableau formé, on ajoute la chaine de caractère correspondant à l'attribut avec un espace, on vérifie si l'attribut est plus petit que la longueur maximal de l'attribut, et on itère le nombre manquant d'espace.
-5.Puis, on remet une barre de `-` à la fin du tableau ainsi formé.
+5. Puis, on remet une barre de `-` à la fin du tableau ainsi formé.
 
 ## 📚 Le menu
 
