@@ -8,6 +8,9 @@ Les calculatrice HP utilisent la notation polosaise inversée Reverse Polish Not
 
 On rentre en premier les valeurs puis les opérations.
 
+Exemple : `2 2 + = 4`
+
+
 ## ➗ Opération
 
 * `+` : Addition
