@@ -29,3 +29,5 @@ Nous avons ajouté la fonction menu pour afficher les fonctions utilisable dans 
 ## 🤓 Qui a fait quoi ?
 
 Enzo à fait la fonction affichage et la fonction main. Pierre-Emmanuel à fait la coloration, les petites fonction et la documentation. Nous avons tous les deux débogués et tous les deux pensé à une amélioration : empecher de quitter avec `ctrl+c` et `ctrl+d`, ce qui permet d'empecher certains types de corruptions. 
+
+Nous avons passé au moins 10 heures à nous deux en plus du temps en cours pour améliorer, trouver les idées et déboguer ce programme.
