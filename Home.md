@@ -2,10 +2,10 @@
 
 ## Liste des programmes crées:
 
-* Calculatrice HP en Python (CLI)
+* [Calculatrice HP en Python](https://github.com/Venodez/Programmes/wiki/Calculatrice-HP-en-Python) (CLI)
 * [Utilisation du SQL dans Python](https://github.com/Venodez/Programmes/wiki/Utilisation-du-SQL-dans-Python) (CLI)
 
-L'utilisation des programmes est l'acronyme entre paranthèse:
+L'utilisation des programmes est l'acronyme entre parenthèse:
 
 * CLI -> Command LIne  
 * WEB -> Page web
