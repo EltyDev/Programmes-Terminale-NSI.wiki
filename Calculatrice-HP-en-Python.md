@@ -10,14 +10,14 @@ On rentre en premier les valeurs puis les opérations.
 
 ## ➗ Opération
 
-* \+ : Addition
-* \- : Soustraction
-* \* : Multiplication
-* / : Division
-* ** : Puissance
-* sin : Sinus
-* cos : Cosinus
-* tan : Tangente
-* exp : Exponentiel
-* log : Logarithme 
-* log10 : Logarithme base 10  
+* `` : Addition
+* `` : Soustraction
+* `` : Multiplication
+* `/` : Division
+* `**` : Puissance
+* `sin` : Sinus
+* `cos` : Cosinus
+* `tan` : Tangente
+* `exp` : Exponentiel
+* `log` : Logarithme 
+* `log10` : Logarithme base 10  
