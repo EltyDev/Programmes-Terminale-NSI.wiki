@@ -6,7 +6,7 @@ Les calculatrice HP utilisent la notation polosaise inversée Reverse Polish Not
 
 ## 🚀 Fonctionnement
 
-On met rentre en premier les valeurs puis les opération
+On rentre en premier les valeurs puis les opérations
 
 ## ➗ Opération
 
