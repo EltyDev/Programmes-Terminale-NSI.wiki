@@ -16,5 +16,6 @@ La fonction d'affichage est concue
 
 ### Le menu
 
-### Qui a fait quoi ?
-et qui explique comment vous avez conçu la fonction d'affichage, et comment vous géré les contraintes sur le menu, et toute autre précision que vous jugerez utile.
+### 🤓 Qui a fait quoi ?
+
+Enzo à fait la fonction affichage et la fonction main. Pierre-Emmanuel à fait la coloration, les petites fonction et la documentation. Nous avons tous les deux débogués et tous les deux pensé à une amélioration : empecher de quitter avec `ctrl+c` et `ctrl+d`, ce qui permet d'empecher certains types de corruptions. 
