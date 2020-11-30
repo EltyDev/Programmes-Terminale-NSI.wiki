@@ -2,11 +2,11 @@
 
 ## ✒️ Définitions
 
-Les calculatrice HP utilisent la notation polosaise inversée Reverse Polish Notation. Cet notation permet d'exprimer des opérations mathématiques sans parenthèses
+Les calculatrice HP utilisent la notation polosaise inversée Reverse Polish Notation. Cet notation permet d'exprimer des opérations mathématiques sans parenthèses.
 
 ## 🚀 Fonctionnement
 
-On rentre en premier les valeurs puis les opérations
+On rentre en premier les valeurs puis les opérations.
 
 ## ➗ Opération
 
