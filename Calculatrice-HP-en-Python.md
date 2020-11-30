@@ -10,7 +10,7 @@ On rentre en premier les valeurs puis les opérations.
 
 ## ➗ Opération
 
-* + : Addition
+* ++ : Addition
 * - : Soustraction
 * * : Multiplication
 * / : Division
