@@ -6,6 +6,12 @@
 * [Calculatrice HP en Python](https://github.com/Venodez/Programmes/wiki/Calculatrice-HP-en-Python) (CLI)
 * [Utilisation du SQL dans Python](https://github.com/Venodez/Programmes/wiki/Utilisation-du-SQL-dans-Python) (CLI)
 
+## Grand Oral
+
+* [Listes des questions à se poser]()
+* [Les sujets de Venodez]()
+* [Les sujets de PierreM]()
+
 L'utilisation des programmes est l'acronyme entre parenthèse:
 
 * CLI -> Command LIne  
