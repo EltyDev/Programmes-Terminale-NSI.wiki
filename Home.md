@@ -8,7 +8,7 @@
 
 ## Grand Oral
 
-* [Listes des questions à se poser]()
+* [Listes des questions à se poser](https://github.com/Venodez/Programmes-Terminale-NSI/wiki/Liste-des-Questions-%C3%A0-se-poser)
 * [Les sujets de Venodez]()
 * [Les sujets de PierreM]()
 
